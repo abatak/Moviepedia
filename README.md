@@ -71,11 +71,23 @@ A robust testing environment is implemented to ensure logic integrity:
 
 ## Installation & Setup
 
-   * Clone the repository:
+* Clone the repository:
     git clone https://github.com/abatak/Moviepedia.git
 
- *   Open the project in Android Studio.
+* Open the project in Android Studio.
 
- *   Add your TMDB API Key to the project configuration.
+* Log in or sign up at The Movie Database (TMDB): https://www.themoviedb.org/
+
+* Navigate to Settings > API from your profile menu.
+
+* Click Create and select Developer to generate your API Key (v3 auth).
+
+
+ *   In the project root, create a file named secret.properties
+
+ *   Add your key to the file exactly like this:
+     TMDB_API_KEY="your_api_key_here"
 
  *   Sync Gradle and run the :app module.
+
+   
